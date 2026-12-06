@@ -1,97 +1,211 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Padelitics Privacy & Support</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Figtree:wght@400;600;700&display=swap">
+<meta name="description" content="Padelitics privacy policy, your rights, deleting your account and support.">
 <style>
+@font-face{font-family:BS;src:url(links/bs.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:FG;src:url(links/fg.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--bg:#F4F7F7;--surface:#FFFFFF;--fg:#0D2730;--muted:#4F6870;--line:#D8E3E5;--court:#0B3847;--brand:#C24A08;--ball:#D4EE2B;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--bg:#081A20;--surface:#0E252D;--fg:#E5EFF1;--muted:#9DB4BA;--line:#1E3B44;--court:#0F4A5C;--brand:#F47A30;color-scheme:dark}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Figtree,system-ui,-apple-system,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 FG,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
 .band{background:var(--court);color:#fff}
 .wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 .band .wrap{padding-block:40px 32px;display:flex;flex-direction:column;gap:6px}
-.dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--ball);vertical-align:-2px;margin-right:8px}
-h1{margin:0;font:800 clamp(34px,8vw,52px)/1 "Big Shoulders Display","Arial Narrow",sans-serif;text-transform:uppercase}
-.band p{margin:0;opacity:.85}nav{display:flex;gap:16px;margin-top:10px}nav a{color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid var(--ball)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--ball);vertical-align:-2px;margin-inline-end:8px}
+h1{margin:0;font:900 clamp(34px,8vw,52px)/1 BS,"Arial Narrow",sans-serif;text-transform:uppercase}
+.band p{margin:0;opacity:.85}nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:10px}nav a{color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid var(--ball)}
 main .wrap{padding-block:32px 56px;display:flex;flex-direction:column;gap:40px}
 section{display:flex;flex-direction:column;gap:12px}
-h2{margin:0;font:800 30px/1.1 "Big Shoulders Display","Arial Narrow",sans-serif;text-transform:uppercase}
+h2{margin:0;font:900 30px/1.1 BS,"Arial Narrow",sans-serif;text-transform:uppercase}
 h3{margin:12px 0 0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
-p{margin:0;max-width:65ch}.meta{color:var(--muted);font-size:14px}
+[dir=rtl] h3{letter-spacing:0;font-size:15px}
+p,li{max-width:65ch}p{margin:0}ul{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px}.meta{color:var(--muted);font-size:14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
 .mail{font-weight:700;user-select:all}a{color:var(--brand)}
-</style></head><body>
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:start;vertical-align:top}th{color:var(--muted);font-weight:700}
+</style></head>
+<body>
 <header class="band"><div class="wrap">
   <strong><span class="dot"></span>Padelitics</strong>
   <h1>Privacy &amp; Support</h1>
-  <p>Padelitics: Padel Game Nights, by Amer Srour (BEEYOND TECH), Muscat, Oman</p>
-  <nav><a href="#privacy">Privacy policy</a><a href="#delete-account">Delete account</a><a href="#support">Support</a></nav>
+  <p>Padelitics: Padel Game Nights, by Amer Srour (BEEYOND TECH), Muscat, Sultanate of Oman</p>
+  <nav><a href="#privacy">Privacy policy</a><a href="#rights">Your rights</a><a href="#delete-account">Delete account</a><a href="#support">Support</a><a href="#ar" lang="ar">العربية</a></nav>
 </div></header>
 <main><div class="wrap">
 <section id="privacy">
   <h2>Privacy policy</h2>
-  <p class="meta">Last updated 5 December 2026 (league profile photos with an automatic safety check, and game night alerts)</p>
-  <p>Padelitics helps padel groups run game nights (Americano, Mexicano, King of the Court and Team Americano): rotations, scores, rankings and highlights. It has no ads and no tracking. A Padelitics profile is optional.</p>
+  <p class="meta">Last updated 6 December 2026. Consent version 2026-12-1.</p>
+  <p>Padelitics helps padel groups run game nights: rotations, scores, rankings and highlights. It is free, has no ads, no tracking and never sells data. You can use it fully on your phone without an account. This policy explains what reaches our server, why, for how long, and your rights. It follows Oman's Personal Data Protection Law (Royal Decree 6/2022 and its Executive Regulations) and is written to meet the main privacy laws of the places where people use Padelitics, including Saudi Arabia, the UAE, Qatar, Bahrain, Kuwait, the EU and UK (GDPR) and California (CCPA).</p>
+
+  <h3>Who is responsible (controller) and how to reach us</h3>
+  <div class="card"><p><strong>Controller:</strong> BEEYOND TECH, Muscat, Sultanate of Oman (publisher of Padelitics).</p>
+  <p><strong>Personal data protection officer:</strong> Amer Srour. Email <span class="mail">dev@gripfitnessstudio.com</span> (subject "Privacy"). We answer within 30 days, usually within two working days.</p></div>
+
+  <h3>The short version</h3>
+  <ul>
+   <li>Your games, players, scores and photos stay on your phone unless you choose an online feature.</li>
+   <li>Online features (profile, online leagues, Open Games, attendance links, votes) are for adults aged 18 or over, and only after you agree on the consent screen in the app.</li>
+   <li>We never ask for health, fitness-tracker, biometric, ID, payment, religious, political or other sensitive data, and we use no face recognition.</li>
+   <li>We store no email addresses, no age and no gender.</li>
+   <li>Most online data deletes itself within 14 to 30 days. Your account data stays until you delete it.</li>
+   <li>Our server runs on Cloudflare, which may store data outside Oman. You agree to this on the consent screen, and you can withdraw at any time.</li>
+  </ul>
+
+  <h3>Consent and age (18+)</h3>
+  <p>Before anything personal leaves your phone, the app shows a consent screen. You can only agree after confirming you are 18 or older. If you tap "I'm under 18" or "Not now", the app keeps working on your phone only, you stay signed out, and nothing personal is uploaded (only the anonymous daily counters described below). If you are signed in, we keep a record that you agreed (consent version, date and time, platform and app version) to prove it, as the law requires. You can withdraw consent at any time in the app (Settings › Your profile › Withdraw consent): you are signed out everywhere and online features stop. Withdrawing does not undo processing that happened before. To erase your data as well, delete your account.</p>
+
   <h3>Your games stay on your phone</h3>
-  <p>Players, nicknames, photos, scores, history, voice clips and settings are saved only on your device. We never receive your games or your players' details.</p>
-  <h3>Padelitics profiles (optional)</h3>
-  <p>If you sign in with Apple or Google, we receive an account identifier and, if you allow it, your name and email address. We store your profile (name, nickname, username, playing side, home club and a short bio) and link it to the player you claim in a league, after that league's admin confirms it's you. You can also add your age range and gender (both optional, “Prefer not to say” by default). They are private: never shown to other players or league admins, and used only as totals (for example how many players are 25–34) to improve the app.</p>
-  <p>When an admin puts a league online, the league name, its player names and the results of finished games (positions, points and matches won, with dates) are stored on our server so profiles can show titles, medals and streaks across groups. In an online league, profile photos are stored on our server too, so every member sees the same photos (see Profile photos below).</p>
-  <p>Other members of a league you join can see your profile and stats. League admins see a masked email when you ask to claim a player. You can edit your profile at any time, and delete your account in the app under Settings › Your profile › Delete account. Deleting removes your profile, your sign-in, your claims and any online league you created,; your past results stay in other admins' leagues without your name linked.</p>
-  <h3>Open Games (optional)</h3>
-  <p>Open Games are public game nights that signed-in players host or join. If you use them, we store your player profile (name, nickname, playing side and hand, city), whether you accepted the Open Games rules and confirmed you are an adult, the games you host (title, format, venue and its map link, date, time, price, level, spots and notes) and the games you join, and whether you showed up (your reliability band). If you add a profile photo, it is stored on our server and shown to other Open Games players. Other players can see your profile, photo and reliability band.</p>
+  <p>Players, nicknames, photos, scores, history, voice clips and settings are saved only on your device. We do not receive them unless you use one of the online features below.</p>
+
+  <h3>Padelitics account (optional, 18+)</h3>
+  <p>If you sign in with Apple or Google, we receive an account identifier from them and, if you allow it, your name. We do not store your email address. We store your profile (name, nickname, username, playing side and hand, home club or city, a short bio) and, when a league admin confirms it is you, the link between your account and your player in that league. Other members of a league you join can see your profile and stats.</p>
+
+  <h3>Online leagues</h3>
+  <p>When an admin puts a league online, the league name, its player names and the results of finished games (positions, points, matches won, dates) are stored on our server so every member sees the same draw, table and history. A league is kept until its admin removes it or deletes their account.</p>
+
   <h3>Profile photos</h3>
-  <p>In an online league, a player's profile photo (added by the player or by a league admin) is stored on our server and shown to the members of that league; in Open Games it is shown to other Open Games players. Photos are small (an avatar of about 256 pixels). Before anyone else can see a photo, it is checked automatically for nudity, violence and other unsafe content by an AI model that runs on our hosting provider's network (Cloudflare Workers AI); the photo is not used to train the model and is not kept by the check. Unsafe photos are refused and never stored; two refused photos pause photo uploads on that account for 7 days. If the check cannot run, the photo is held: only its owner and the league admins see it until it passes. Any member can report a photo, and the league admin reviews reported photos and can remove them. A player can lock their photo so only they can change it. Removing a photo deletes it from our server, and deleting your account deletes the photos you uploaded and the photos of the online leagues you own (to have a league's photos removed without deleting your account, email us).</p>
-  <p>You can report a game, a player or a photo, and block a player. We store reports (who reported what, and why) to review them, normally within 24 hours, and we may hide content or suspend accounts that break the rules. Reports are deleted after 90 days. Blocks are kept until you remove them. Past games and the list of who joined them are deleted 60 days after the game date. Deleting your account removes your profile, photo, the games you host, your joins, blocks and the reports you made.</p>
-  <h3>World padel</h3>
-  <p>The World padel section shows the public Premier Padel schedule and links to news articles from other websites. Opening an article or a draw takes you to that website, under its own privacy policy. We do not track what you read.</p>
-  <h3>Attendance links (optional)</h3>
-  <p>If the organiser shares an attendance link for the next game, the app sends that game's date, time, venue, court cost and the first names on the list to our server, so friends can open the link and reply In, Maybe or Out. Friends who add themselves enter only a name. This data is used only to show that link page, is never sold or shared, and is deleted automatically 90 days after the planned date. If you never share a link, nothing leaves your phone.</p>
-  <h3>Player of the Day votes (optional)</h3>
-  <p>If the organiser starts a phone vote after a game, the app sends the first names of that night's players to our server so each player can open the link and vote. We store each vote (who voted for whom) until the organiser reveals the winner, and delete the vote 30 days later.</p>
-  <h3>Awards votes (optional)</h3>
-  <p>If the organiser opens a phone vote for the year-end awards, the app sends the league name, the year, the award categories, the nominees' first names and the first names of the players who may vote to our server, so each player can open the link and vote. We store each ballot until the organiser reveals the winners and show the organiser only the number of votes per nominee, never who voted for whom. Ballots are deleted 60 days after the reveal, or 60 days after the vote was opened if it is never revealed.</p>
-  <h3>Usage counts</h3>
-  <p>Once a day the app sends anonymous counters to our server: the app version, the system (iPhone, Android or web), the app language and how many times features were used (for example game nights started). From December 2026 we also count the country of the phone's network, as worked out by our hosting provider from the connection. These are totals per day: they contain no names, no account and no device identifier, and we cannot tell who sent them. We use them to see how many people use the app and where, and to decide what to improve.</p>
-  <h3>Diagnostics</h3>
-  <p>To find and fix problems, the app sends error and crash reports to our server: the error message, the app version, the device type and system version, a random install number (not linked to your name or account) and short technical details such as how balanced a game's rotation was. Reports contain no player names, photos or scores. You can turn this off in Settings › Backup &amp; data › Diagnostics. If you tap Send diagnostics, the app also sends its recent activity log (button taps and app events, again without names) and, only if you tick the box, the current game. Reports are used only to fix the app, are never sold or shared, and are deleted after 30 days.</p>
-  <h3>Reminders</h3>
-  <p>On iPhone and Android, game reminders and reply alerts are local notifications created on your device. To show new replies, the app checks your attendance link on our server from time to time while a game is planned.</p>
-  <p>Game night alerts: if you are signed in and allow notifications, your phone gives the app a push token (an address for notifications, issued by Apple or Google). We store it with your account, platform and app language so a league organiser can alert members when a new game night is planned. The alert (league name, date and time) is delivered by Apple Push Notification service on iPhone and Firebase Cloud Messaging (Google) on Android, under their own privacy policies. Tokens are deleted when you turn alerts off, when Apple or Google reports them as no longer valid, or when you delete your account.</p>
-  <h3>Location and check-ins</h3>
-  <p>On game day, if you allow location, the app checks you in automatically when you reach the court: your phone compares its own position with the court's and, if you are there, tells our server only that you have arrived and the time. Your position is never sent or stored. Arrivals ("on my way", "here", "pulled out late") are kept with the planned night and deleted with it. If the organiser has no map pin for the venue, their own first check-in there saves the court's location on the plan, like a map link. "Use my location" in Open games works the same way: the search runs on your phone. Every check-in is confirmed this way (or by the organiser), so checking in needs location; without it, the organiser can check you in. You can turn auto check-in off on the Check-in card or turn location off in your phone's settings.</p>
-  <h3>What we don't collect</h3>
-  <p>No advertising identifiers, no tracking across apps or websites, no location history and no precise location on our server (only the country counted above, a city if you type one in your profile, and the arrival time when you check in) and no contacts.</p>
-  <h3>Purchases</h3>
-  <p>Subscriptions, single nights and offer codes are handled by Apple (App Store) or Google (Google Play) under their own privacy policies. We never see card details. The app only learns whether a purchase is active. On Android, to show the date your subscription renews or ends, the app sends the Google Play purchase token to our server, which asks Google for that date; the token is not stored.</p>
-  <h3>Camera, microphone and photos</h3>
-  <p>Used only when you choose to take a photo, record a chant or dictate a name. Recordings stay on your device unless you share them yourself; photos stay on your device unless you share them yourself or set them as a profile photo in an online league or Open Games (see Profile photos above). When you dictate on iPhone, the audio is processed by Apple's speech recognition (it may be sent to Apple to turn it into text) under Apple's privacy policy; on Android it is processed by the phone's speech service. We never receive the audio.</p>
-  <h3>Sharing and backups</h3>
-  <p>Posters, player cards and backup files go only where you send them. Automatic backups are saved on your own device.</p>
+  <p>In an online league or Open Games, a profile photo (a small avatar of about 256 pixels) is stored on our server and shown to that league's members or Open Games players. Before anyone else sees it, it is checked automatically for nudity, violence and other unsafe content by an AI model on our hosting provider's network (Cloudflare Workers AI). The check does not identify people, the photo is not used to train any model, and unsafe photos are refused and never stored. Members can report a photo and admins can remove it. Please only add a photo of another person with their permission. We are replacing photos with a large set of drawn avatars; when that update arrives, uploaded photos will be deleted from our server.</p>
+
+  <h3>Open Games (optional, 18+)</h3>
+  <p>Public game nights that signed-in adults host or join. We store your player card (name, nickname, playing side and hand, city), that you accepted the rules and confirmed you are an adult, the games you host (title, format, venue and map link, date, time, price, level, spots, notes), the games you join and whether you showed up. Games, joins and attendance are deleted 14 days after the game date. Reports are deleted after 30 days. Blocks stay until you remove them.</p>
+
+  <h3>Attendance links, check-ins and votes</h3>
+  <p>If an organiser shares an attendance link, the game's date, time, venue, court cost and the first names on the list go to our server so friends can reply In, Maybe or Out. Friends who add themselves type only a name. On game day, if you allow location, your phone compares its own position with the court and tells the server only "arrived" and the time; your position is never sent or stored. Player of the Day and awards votes store each vote until the reveal; organisers see totals, never who voted for whom. All of this is deleted 14 days after the game (30 days after creation if it has no date).</p>
+
+  <h3>Game night alerts</h3>
+  <p>If you are signed in and allow notifications, we store your phone's push address (issued by Apple or Google) with your account, platform and language, so an organiser can alert league members about a new game night. Alerts are delivered by Apple Push Notification service or Firebase Cloud Messaging. Addresses are deleted when you turn alerts off, when the phone has not been seen for 60 days, or when you delete your account.</p>
+
+  <h3>Usage counts and diagnostics</h3>
+  <p>Once a day the app sends anonymous counters (app version, system, language, how often features were used, and the country of the network as seen by our hosting provider). They contain no names, accounts or device identifiers. Error reports contain the error, app version, device type and a random install number not linked to you, never names, photos or scores; you can turn them off in Settings › Backup &amp; data › Diagnostics. Error reports are deleted after 14 days.</p>
+
+  <h3>Feedback, ideas and requests</h3>
+  <p>Tester feedback and screenshots you send are deleted after 14 days. Idea votes are deleted within 30 days. Written privacy requests are kept 60 days, then deleted.</p>
+
+  <h3>Weather and fonts</h3>
+  <p>The heat warning's weather is fetched by our server, so your phone never contacts the weather service. Fonts are built into the app and website. Neither sends any personal data.</p>
+
+  <h3>Why we process your data (legal bases)</h3>
+  <ul>
+   <li><strong>Your express consent</strong> (Oman PDPL Article 10; GDPR Article 6(1)(a)) for every online feature, for storage outside Oman, and for alerts.</li>
+   <li><strong>Providing the service you asked for</strong> (GDPR Article 6(1)(b)): showing your league to its members, running a game night.</li>
+   <li><strong>Keeping the service safe</strong> (legitimate interest, GDPR Article 6(1)(f); permitted under the PDPL): rate limits, photo safety checks, reports, error fixing.</li>
+   <li><strong>Legal duties</strong>: answering lawful requests from authorities.</li>
+  </ul>
+  <p>We do not sell or "share" personal data (as defined by the CCPA), use it for advertising, profile you or make automated decisions with legal effects about you.</p>
+
+  <h3>Who processes data for us</h3>
+  <table><tr><th>Provider</th><th>Purpose</th><th>Where</th></tr>
+   <tr><td>Cloudflare, Inc.</td><td>Server, database, photo safety check</td><td>Global network; may be outside Oman</td></tr>
+   <tr><td>Apple, Google</td><td>Sign-in, push alerts, app stores, speech-to-text on your phone</td><td>Their own networks, under their own privacy policies</td></tr>
+  </table>
+  <p>Data stored outside Oman is protected by encryption in transit (HTTPS), access control and the safeguards in Cloudflare's data processing terms, so the level of protection is not lower than Oman's law requires. We transfer data abroad only with your explicit consent, given on the consent screen.</p>
+
+  <h3>How we protect it</h3>
+  <ul>
+   <li>All traffic uses HTTPS; data is encrypted at rest by our hosting provider.</li>
+   <li>Administrator access needs a Face ID passkey.</li>
+   <li>Requests are rate-limited against password guessing and flooding.</li>
+   <li>Strict web security headers.</li>
+   <li>Each account can reach only its own data, and we test for this.</li>
+   <li>Session tokens expire after 180 days of no use.</li>
+  </ul>
+
+  <h3>If something goes wrong</h3>
+  <p>If a data breach could harm your rights, we notify Oman's Ministry of Transport, Communications and Information Technology within 72 hours of learning about it, and we notify affected users within 72 hours when it could cause serious harm, with what happened, its likely effect and what we did about it. Where other laws apply (for example GDPR), we notify their regulators within their deadlines too.</p>
+
   <h3>Children</h3>
-  <p>Padelitics is not directed at children under 13.</p>
-  <h3>Deleting your data</h3>
-  <p>Delete games or players inside the app, or delete the app to remove everything it stored. To remove an attendance link sooner, email us the link and we delete it within two working days.</p>
+  <p>Online features are for adults aged 18 or over. People under 18 can use Padelitics on their phone only; the app uploads nothing personal for them. We do not knowingly collect personal data from anyone under 18. If we learn that we have, we delete it. Parents can contact us at the address above.</p>
+
   <h3>Changes</h3>
-  <p>If this policy changes, the date above changes and the new version appears here.</p>
+  <p>If this policy changes, the date above changes. If the change affects what you agreed to, the app asks for your consent again before anything new is processed.</p>
 </section>
+
+<section id="rights">
+  <h2>Your rights</h2>
+  <p>Wherever you live, you can:</p>
+  <ul>
+   <li><strong>Get a copy</strong> of your data in a portable file.</li>
+   <li><strong>Correct</strong> it, or edit your profile yourself.</li>
+   <li><strong>Delete</strong> your account and data.</li>
+   <li><strong>Withdraw consent</strong> at any time.</li>
+   <li><strong>Object to</strong> or <strong>restrict</strong> processing.</li>
+   <li><strong>Be told</strong> about a breach that affects you.</li>
+   <li><strong>Complain</strong> to a regulator: in Oman, the Ministry of Transport, Communications and Information Technology; elsewhere, your local data protection authority.</li>
+  </ul>
+  <p>We never charge for this or treat you differently for using your rights.</p>
+  <div class="card"><strong>In the app</strong><p>Settings › Your profile: Your data (download a copy), Correct my data, Withdraw consent, Delete account (Your data, Correct my data and Withdraw consent from version 2.9.4 on Android and 1.0.7 on iPhone).</p></div>
+  <div class="card"><strong>On the web</strong><p><a href="https://padelitics-api.padelitics.workers.dev/privacy/request">padelitics-api.padelitics.workers.dev/privacy/request</a>: sign in with Google to download your data, send a correction or question, or delete your account.</p></div>
+  <div class="card"><strong>Only your own data</strong><p>To protect everyone, requests are answered only for the account you are signed in with. We never send anyone else's data, and we never send data by email. Names typed on an attendance link or a vote are not linked to any account, so nobody can prove they own them; they delete themselves within 14 to 30 days, and the organiser can remove a name sooner.</p></div>
+</section>
+
 <section id="delete-account">
   <h2>Delete your account</h2>
   <p class="meta">Padelitics: Padel Game Nights, by BEEYOND TECH</p>
   <div class="card"><strong>In the app (fastest)</strong><p>Open Padelitics › Settings › Your profile › Delete account, then confirm. Your account is deleted straight away.</p></div>
-  <div class="card"><strong>By email</strong><p>If you no longer have the app, email <span class="mail">dev@gripfitnessstudio.com</span> from the email address of your Apple or Google sign-in with the subject "Delete my Padelitics account". We delete it within 7 days and confirm by email.</p></div>
-  <h3>What is deleted</h3>
-  <p>Your profile (name, nickname, username, playing side, home club, bio), your sign-in identifiers and email, your sessions, your claims on players, and any online league you created, with its members, games and shared league state, plus your Open Games profile and photo, the league photos you uploaded (unless their player locked them as their own), the games you host, your joins, blocks, the reports you made and your push tokens.</p>
-  <h3>What is kept</h3>
-  <p>Results of games you played in leagues owned by other people stay in those leagues, without your name or account linked. Diagnostic reports are not linked to your account and are deleted automatically after 30 days. Attendance links are deleted 90 days after the planned date. Games kept only on your phone are removed when you delete them or the app.</p>
-  <h3>Deleting some data without deleting your account</h3>
-  <p>You can edit or clear your profile, remove a league from online sharing (Unlink league), withdraw a player claim, delete games and players in the app, and turn off automatic error reports in Settings › Backup &amp; data › Diagnostics.</p>
+  <div class="card"><strong>On the web</strong><p>If you signed in with Google and no longer have the app, open <a href="https://padelitics-api.padelitics.workers.dev/privacy/request">the Your data page</a>, sign in with the same Google account and tap Delete my account. If you signed in with Apple, reinstall Padelitics (free), sign in with the same Apple account and delete from Settings › Your profile. We cannot delete an account from an email, because we do not store email addresses and an email cannot prove the account is yours.</p></div>
+  <div class="card"><strong>What is deleted</strong><p>Your profile, sign-in identifiers, sessions, consent record, claims on players, any online league you own (with its members, games, shared state and photos), your Open Games card and photo, the league photos you uploaded (unless their player locked them as their own), the games you host, your joins, blocks, the reports and requests you made, and your alert addresses.</p></div>
+  <div class="card"><strong>What is kept</strong><p>Results of games you played in leagues owned by other people stay in those leagues without your account linked. Anonymous counters and error reports are not linked to you and delete themselves within 14 days. Games kept only on your phone are removed when you delete them or the app.</p></div>
 </section>
+
 <section id="support">
   <h2>Support</h2>
-  <div class="card"><strong>Restore Padelitics Pro</strong><p>Settings › Padelitics Pro › Restore purchases. Use the same Apple ID or Google account you subscribed with.</p></div>
-  <div class="card"><strong>Redeem a code</strong><p>Tap "Have a code?" on the paywall, or Settings › Redeem a code.</p></div>
-  <div class="card"><strong>Cancel a subscription</strong><p>iPhone: Settings › your name › Subscriptions › Padelitics. Android: Play Store › Profile › Payments &amp; subscriptions.</p></div>
-  <div class="card"><strong>Move to a new phone</strong><p>Settings › Back up, then restore that file on the new phone. Padelitics Pro moves with your store account.</p></div>
+  <div class="card"><strong>Move to a new phone</strong><p>Settings › Back up, then restore that file on the new phone.</p></div>
   <div class="card"><strong>Contact</strong><p>Email <span class="mail">dev@gripfitnessstudio.com</span>. We usually reply within two working days.</p></div>
+</section>
+
+<section id="ar" lang="ar" dir="rtl">
+  <h2>سياسة الخصوصية</h2>
+  <p class="meta">آخر تحديث 6 ديسمبر 2026. إصدار الموافقة 2026-12-1.</p>
+  <p>بادليتكس يساعد مجموعات البادل على تنظيم الأمسيات: التبديلات والنتائج والترتيب. التطبيق مجاني، بلا إعلانات ولا تتبع، ولا نبيع أي بيانات. يمكنك استخدامه كاملًا على هاتفك بدون حساب. تتبع هذه السياسة قانون حماية البيانات الشخصية في سلطنة عُمان (المرسوم السلطاني 6/2022 ولائحته التنفيذية)، وكُتبت لتلبي أهم قوانين الخصوصية حيث يُستخدم التطبيق، ومنها السعودية والإمارات وقطر والبحرين والكويت والاتحاد الأوروبي والمملكة المتحدة وكاليفورنيا.</p>
+  <h3>المسؤول عن البيانات والتواصل</h3>
+  <div class="card"><p><strong>المتحكم:</strong> BEEYOND TECH، مسقط، سلطنة عُمان (ناشر بادليتكس).</p><p><strong>مسؤول حماية البيانات الشخصية:</strong> عامر سرور. البريد <span class="mail">dev@gripfitnessstudio.com</span> (الموضوع "Privacy"). نرد خلال 30 يومًا، وعادةً خلال يومي عمل.</p></div>
+  <h3>باختصار</h3>
+  <ul>
+   <li>مبارياتك ولاعبوك ونتائجك وصورك تبقى على هاتفك، إلا إذا اخترت ميزة عبر الإنترنت.</li>
+   <li>الميزات عبر الإنترنت لمن هم في سن 18 فأكثر فقط، وبعد موافقتك في شاشة الموافقة داخل التطبيق.</li>
+   <li>لا نطلب أبدًا بيانات صحية أو بيومترية أو هوية أو دفع أو دينية أو سياسية أو أي بيانات حساسة، ولا نستخدم التعرّف على الوجوه.</li>
+   <li>لا نحفظ البريد الإلكتروني ولا العمر ولا الجنس.</li>
+   <li>معظم البيانات عبر الإنترنت تُحذف تلقائيًا خلال 14 إلى 30 يومًا. بيانات حسابك تبقى حتى تحذفه.</li>
+   <li>خادمنا يعمل على Cloudflare وقد تُحفظ البيانات خارج سلطنة عُمان. توافق على ذلك في شاشة الموافقة، ويمكنك سحب موافقتك في أي وقت.</li>
+  </ul>
+  <h3>الموافقة والعمر (18+)</h3>
+  <p>قبل أن تخرج أي بيانات شخصية من هاتفك، يعرض التطبيق شاشة موافقة، ولا يمكنك الموافقة إلا بعد تأكيد أن عمرك 18 عامًا أو أكثر. إذا اخترت "عمري أقل من 18" أو "ليس الآن"، يستمر التطبيق على هاتفك فقط وتبقى غير مسجّل، ولا يُرسل أي شيء شخصي. إذا كنت مسجّلًا، نحتفظ بسجل موافقتك (الإصدار والتاريخ والوقت والنظام وإصدار التطبيق) لإثباتها كما يتطلب القانون. يمكنك سحب الموافقة في أي وقت (الإعدادات › ملفك › سحب الموافقة)، فيتم تسجيل خروجك من كل مكان وتتوقف الميزات عبر الإنترنت. لحذف بياناتك أيضًا، احذف حسابك.</p>
+  <h3>ما يصل إلى خادمنا</h3>
+  <ul>
+   <li><strong>الحساب (اختياري):</strong> معرّف من Apple أو Google واسمك إن سمحت، وملفك (الاسم واللقب واسم المستخدم وجهة اللعب واليد والنادي أو المدينة ونبذة قصيرة).</li>
+   <li><strong>الدوريات عبر الإنترنت:</strong> اسم الدوري وأسماء اللاعبين ونتائج المباريات، حتى يحذفها المشرف.</li>
+   <li><strong>الصور:</strong> صورة صغيرة تُفحص آليًا قبل ظهورها ضد المحتوى غير اللائق (دون التعرّف على الأشخاص)، وسنستبدل الصور قريبًا بمجموعة كبيرة من الأفاتار المرسومة وتُحذف الصور المرفوعة.</li>
+   <li><strong>المباريات المفتوحة:</strong> بطاقتك والمباريات التي تنظمها أو تنضم إليها، وتُحذف بعد 14 يومًا من موعد المباراة، والبلاغات بعد 30 يومًا.</li>
+   <li><strong>روابط الحضور والتسجيل والتصويت:</strong> الأسماء الأولى والموعد والمكان، وعند التسجيل في الملعب "وصل" والوقت فقط (لا يُرسل موقعك أبدًا)، وتُحذف بعد 14 يومًا من المباراة.</li>
+   <li><strong>التنبيهات:</strong> عنوان الإشعارات لهاتفك، ويُحذف عند إيقاف التنبيهات أو بعد 60 يومًا دون استخدام أو عند حذف الحساب.</li>
+   <li><strong>العدادات وتقارير الأخطاء:</strong> بلا أسماء ولا حسابات، وتُحذف التقارير بعد 14 يومًا.</li>
+   <li><strong>الملاحظات وطلبات الخصوصية:</strong> 14 يومًا للملاحظات و60 يومًا للطلبات.</li>
+  </ul>
+  <h3>الأساس القانوني</h3>
+  <p>موافقتك الصريحة لكل ميزة عبر الإنترنت وللحفظ خارج عُمان وللتنبيهات، وتقديم الخدمة التي طلبتها، وحماية الخدمة من الإساءة. لا نبيع البيانات ولا نستخدمها للإعلانات ولا نبني ملفات عنك.</p>
+  <h3>الحماية</h3>
+  <ul>
+   <li>اتصال مشفّر دائمًا (HTTPS) وتشفير البيانات المخزنة.</li>
+   <li>دخول المشرف ببصمة الوجه.</li>
+   <li>حدود للطلبات ضد التخمين والإغراق.</li>
+   <li>كل حساب يصل إلى بياناته فقط، ونختبر ذلك.</li>
+  </ul>
+  <h3>في حال حدوث اختراق</h3>
+  <p>نبلغ وزارة النقل والاتصالات وتقنية المعلومات خلال 72 ساعة من علمنا إذا كان الاختراق قد يضر بحقوقك، ونبلغ المستخدمين المتأثرين خلال 72 ساعة إذا كان قد يسبب ضررًا جسيمًا.</p>
+  <h3>الأطفال</h3>
+  <p>الميزات عبر الإنترنت للبالغين 18 عامًا فأكثر. من هم دون 18 يستخدمون التطبيق على هواتفهم فقط ولا يُرسل عنهم أي شيء شخصي. إذا علمنا أننا جمعنا بيانات من قاصر نحذفها.</p>
+  <h3>حقوقك</h3>
+  <ul>
+   <li>الحصول على نسخة من بياناتك.</li>
+   <li>تصحيحها.</li>
+   <li>حذفها.</li>
+   <li>سحب الموافقة.</li>
+   <li>الاعتراض على المعالجة أو تقييدها.</li>
+   <li>معرفة أي اختراق يمسّك.</li>
+   <li>تقديم شكوى إلى وزارة النقل والاتصالات وتقنية المعلومات أو الجهة المختصة في بلدك.</li>
+  </ul>
+  <p>داخل التطبيق: الإعدادات › ملفك (بياناتك، تصحيح بياناتي، سحب الموافقة، حذف الحساب). على الويب: <a href="https://padelitics-api.padelitics.workers.dev/privacy/request">صفحة بياناتك</a> بتسجيل الدخول عبر Google. لحمايتك، نرد فقط عن الحساب الذي سجّلت الدخول به، ولا نرسل بيانات أي شخص آخر، ولا نرسل البيانات بالبريد.</p>
+  <h3>حذف الحساب</h3>
+  <p>الإعدادات › ملفك › حذف الحساب، ثم التأكيد. يُحذف فورًا مع ملفك وتسجيل دخولك وسجل موافقتك ودورياتك وصورك ومبارياتك المفتوحة وتنبيهاتك.</p>
 </section>
 </div></main>
 </body></html>
